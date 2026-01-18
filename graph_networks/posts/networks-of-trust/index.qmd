@@ -1,0 +1,15 @@
+---
+title: "Networks of Trust and Deceit: Modelling Financial Users"
+date: 2026-01-17
+categories: [graphs, fraud, fintech]
+format:
+  html:
+    toc: true
+---
+
+Most traditional fraud models treat each user as an independent data point with a risk score. That abstraction is convenient, but it misses how modern fraud actually operates. Coordinated attacks are not collections of isolated anomalies. They are organized systems, constrained by shared infrastructure and orchestrated through a small number of controlling entities. To see this, the unit of analysis has to shift from individual rows to network structure.
+Device-sharing networks provide a particularly direct window into this coordination. While fraudsters can create many accounts, they are limited by hardware. Phones, emulators, and SIM-bound devices are reused across multiple victims and mule accounts. If two users authenticate from the same device within a short time window, that shared footprint forms an edge. Building a graph where nodes are users and edges represent shared devices produces connected components that often correspond to operational clusters.
+Most of these components are harmless: families sharing phones or small businesses sharing terminals. Simple structural filters remove much of this noise. Very small components are ignored, tree-like or star-shaped topologies are excluded, and known legitimate shared devices are whitelisted. What remains are dense, cyclic subgraphs that are difficult to explain through normal behavior and are strongly indicative of coordination.
+Within such a subgraph, not all nodes play the same role. A few accounts tend to sit at the center, appearing across multiple devices and linking otherwise separate groups. Eigenvector centrality captures this by assigning high scores to nodes connected to other influential nodes. In practice, the most central accounts often correspond to coordinators, while peripheral nodes are more likely victims or mule accounts.
+This approach is attractive because it is interpretable and operationally feasible. Investigators can visualize the graph, see why a node is central, and relate it to concrete device sharing patterns. Contact networks add useful social context, but device networks are closer to the causal mechanism of organized fraud. The broader lesson is that fraud is a property of structure, not just of individuals, and graph topology makes that structure visible.
+

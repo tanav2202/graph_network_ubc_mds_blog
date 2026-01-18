@@ -1,0 +1,20 @@
+---
+title: "About"
+image: profile.jpg
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/tanav-bajaj/
+    - icon: github
+      text: Github
+      href: https://github.com/tanav2202
+
+---
+
+I’m Tanav, a Master’s of Data Science student at UBC.  
+This blog is where I write about applied ML for my MDS program
+
+If you’re here for the graph fraud post, start here:
+[Networks of Trust and Deceit: Modelling Financial Users](posts/networks-of-trust/)

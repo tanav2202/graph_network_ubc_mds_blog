@@ -1,0 +1,21 @@
+project:
+  type: website
+  output-dir: ../docs
+
+website:
+  title: "graph_networks"
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/tanav2202
+      - icon: tornado
+        href: https://tanav.xyz
+format:
+  html:
+    theme:
+      - cosmo
+    css: styles.css
+
+
+
